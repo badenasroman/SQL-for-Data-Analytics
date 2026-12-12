@@ -1,3 +1,4 @@
-/.DS_Store
-/data
-/database/sql_course.db
+.DS_Store
+
+/SQLite/data/
+/SQLite/database/sql_course.db
