@@ -1,4 +1,7 @@
 .DS_Store
+.vscode
 
 /SQLite/data/
 /SQLite/database/sql_course.db
+
+/PostgreSQL/data/
